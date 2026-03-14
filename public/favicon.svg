@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200">
+  <defs>
+    <clipPath id="circleClip">
+      <circle cx="100" cy="100" r="90"/>
+    </clipPath>
+  </defs>
+  
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="100" fill="#000000"/>
+  
+  <!-- Image with circular clip -->
+  <image 
+    x="10" 
+    y="10" 
+    width="180" 
+    height="180" 
+    xlink:href="/sequence/s1/prakash.jpeg"
+    clip-path="url(#circleClip)"
+    preserveAspectRatio="xMidYMid slice"
+  />
+  
+  <!-- Border circle - Green -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="#22c55e" stroke-width="2.5"/>
+</svg>
