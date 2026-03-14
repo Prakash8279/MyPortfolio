@@ -9,7 +9,7 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
 
     useEffect(() => {
         // Counter animation
-        let currentProgress = { val: 0 };
+        const currentProgress = { val: 0 };
 
         const tl = gsap.timeline({
             onComplete: () => {
